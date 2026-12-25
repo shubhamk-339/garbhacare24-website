@@ -228,6 +228,20 @@ details.more summary{cursor:pointer;font-weight:800;color:var(--g700);font-size:
 .gallery .ph{display:grid;place-items:center;text-align:center;color:var(--g700);font-weight:700;font-size:14px;border:2px dashed #bcd5cb;background:repeating-linear-gradient(45deg,#f1f7f4,#f1f7f4 10px,#eaf3ef 10px,#eaf3ef 20px)}
 .gallery figcaption{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.92);font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:999px;color:var(--g900)}
 
+
+/* births */
+.births{background:var(--g100)}
+.births .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.births p.lead{margin:14px 0 22px}
+.births ul{list-style:none;display:grid;gap:10px;margin-bottom:26px}
+.births li{display:flex;gap:10px;align-items:flex-start;font-weight:600;color:var(--g900)}
+.births li::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:var(--gold);margin-top:9px}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:260px 260px;gap:14px}
+.mosaic img{width:100%;height:100%;object-fit:cover;border-radius:18px;box-shadow:var(--shadow)}
+.mosaic img:first-child{grid-row:span 2;object-position:center 30%}
+.mosaic img:not(:first-child){object-position:center 20%}
+@media (max-width:920px){.births .wrap{grid-template-columns:1fr}}
+@media (max-width:600px){.mosaic{grid-template-rows:200px 200px;gap:10px}}
 /* social */
 .social-band{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .soc{display:flex;align-items:center;gap:18px;border-radius:var(--radius);padding:26px;color:#fff;transition:.25s}
@@ -455,6 +469,29 @@ footer .disc{max-width:640px;font-size:12.5px;margin-top:8px}
   </div>
 </section>
 
+<!-- BIRTHS -->
+<section class="section births" id="births">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Pregnancy &amp; Delivery</span>
+      <h2 style="margin-top:10px">Welcoming New Lives, Every Day</h2>
+      <p class="lead">From the first antenatal visit to the very first cuddle, Dr. Bhagyashree stays with you through every step of your pregnancy.</p>
+      <ul>
+        <li>Complete antenatal care and scans</li>
+        <li>Normal, painless (epidural) and cesarean deliveries</li>
+        <li>High-risk pregnancies, including twins</li>
+        <li>Post-delivery and breastfeeding support</li>
+      </ul>
+      <a class="btn btn-primary" href="https://wa.me/918454958454?text=Hello%20Doctor%2C%20I%20would%20like%20to%20book%20a%20pregnancy%20consultation." target="_blank" rel="noopener">Book a Pregnancy Consultation</a>
+    </div>
+    <div class="mosaic reveal">
+      <img src="assets/birth-kiss.webp" alt="Dr. Bhagyashree kissing a newborn baby" loading="lazy">
+      <img src="assets/birth-smile.webp" alt="Dr. Bhagyashree smiling at a newborn" loading="lazy">
+      <img src="assets/birth-twins.webp" alt="Dr. Bhagyashree holding newborn twins" loading="lazy">
+    </div>
+  </div>
+</section>
+
 <!-- ABOUT -->
 <section class="section about" id="about">
   <div class="wrap about-grid">
@@ -607,15 +644,15 @@ footer .disc{max-width:640px;font-size:12.5px;margin-top:8px}
   <div class="wrap">
     <div class="section-head reveal">
       <span class="eyebrow">Gallery</span>
-      <h2>Our Clinic &amp; Moments</h2>
+      <h2>Moments of Care</h2>
     </div>
     <div class="gallery reveal">
-      <figure class="tall"><img src="assets/dr-conference.webp" alt="Dr. Bhagyashree at RCOG conference"><figcaption>RCOG Conference</figcaption></figure>
-      <figure class="ph">Clinic reception<br><small>photo coming</small></figure>
-      <figure class="ph">Consultation room<br><small>photo coming</small></figure>
-      <figure class="tall"><img src="assets/dr-portrait.webp" alt="Dr. Bhagyashree Yewale" style="background:linear-gradient(160deg,#155c49,#0b3a2d)"><figcaption>Dr. Bhagyashree</figcaption></figure>
-      <figure class="ph">Operation theatre<br><small>photo coming</small></figure>
-      <figure class="ph">Award ceremony<br><small>photo coming</small></figure>
+      <figure class="tall"><img src="assets/dr-conference.webp" alt="Dr. Bhagyashree at RCOG conference" loading="lazy"><figcaption>RCOG Conference</figcaption></figure>
+      <figure><img src="assets/ot-team.webp" alt="Dr. Bhagyashree with the team in the operation theatre" loading="lazy"><figcaption>In the operation theatre</figcaption></figure>
+      <figure><img src="assets/newborns.webp" alt="Newborn babies resting together" loading="lazy" style="object-position:center"><figcaption>Our little ones</figcaption></figure>
+      <figure class="tall"><img src="assets/covid-ppe.webp" alt="Dr. Bhagyashree in PPE holding a newborn during COVID-19" loading="lazy"><figcaption>COVID-19 second wave</figcaption></figure>
+      <figure><img src="assets/labour-ward-2021.webp" alt="Dr. Bhagyashree holding a baby in the labour ward" loading="lazy" style="object-position:center 25%"><figcaption>Labour ward</figcaption></figure>
+      <figure><img src="assets/dr-portrait.webp" alt="Dr. Bhagyashree Yewale" loading="lazy" style="background:linear-gradient(160deg,#155c49,#0b3a2d)"><figcaption>Dr. Bhagyashree</figcaption></figure>
     </div>
   </div>
 </section>
